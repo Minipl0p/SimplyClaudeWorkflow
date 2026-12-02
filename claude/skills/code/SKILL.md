@@ -15,7 +15,7 @@ But : un ticket fait et compris par l'utilisateur. Après `/code`, la session es
 
 ## Boucle
 1. **Lire** le code concerné. Vérifie dans sa source toute API pas encore utilisée dans le projet.
-2. **Coder** selon les `Droits` du CLAUDE.md (écrire directement, écrire dans le dossier à copier en disant quels fichiers extraire ou ajouter, ou donner les instructions). Le plus petit changement complet :
+2. **Coder** selon les `Droits` du CLAUDE.md (écrire directement, écrire dans le dossier à copier en disant quels fichiers extraire ou ajouter, ou donner les instructions). Skill `ponytail:ponytail` disponible → charge-le et applique-le. Sinon, le plus petit changement complet :
    - réutilise ce qui existe dans le projet, puis la bibliothèque standard, puis une dépendance déjà là ;
    - aucune abstraction, option ou code « pour plus tard » que le ticket ne demande pas ;
    - va au bout : chaque appelant, test ou fichier que le changement touche ;

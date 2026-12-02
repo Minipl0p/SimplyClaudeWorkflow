@@ -4,6 +4,8 @@ description: Prépare le dossier courant pour SimplyClaudeWorkflow (CLAUDE.md, r
 disable-model-invocation: true
 ---
 
+**Mode Ponytail désactivé pendant cette session** (y compris sa ligne de fin « ce que j'ai sauté »).
+
 But : qu'une session lancée depuis ce dossier sache où est tout et ce qu'elle a le droit de faire, sans rien demander.
 Formats des fichiers de travail : `~/.claude/simplyworkflow/formats.md`.
 

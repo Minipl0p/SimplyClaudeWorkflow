@@ -5,6 +5,8 @@ disable-model-invocation: true
 argument-hint: [style | nom du chantier | sujet]
 ---
 
+**Mode Ponytail désactivé pendant cette session** (y compris sa ligne de fin « ce que j'ai sauté »).
+
 But : une doc que son public comprend sans aide, écrite comme les notes existantes. Formats : `~/.claude/simplyworkflow/formats.md`.
 
 Argument `style`, ou `.work/doc-style.md` absent → **Style**. Sinon → **Écriture**.

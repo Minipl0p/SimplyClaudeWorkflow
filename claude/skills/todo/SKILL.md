@@ -4,6 +4,8 @@ description: Session de tri de .work/todo.txt - réordonne, range les sous-parti
 disable-model-invocation: true
 ---
 
+**Mode Ponytail désactivé pendant cette session** (y compris sa ligne de fin « ce que j'ai sauté »).
+
 But : une TODO dans l'ordre où l'utilisateur veut travailler, avec des lignes de taille comparable. Format : `~/.claude/simplyworkflow/formats.md`.
 
 ## Entrée

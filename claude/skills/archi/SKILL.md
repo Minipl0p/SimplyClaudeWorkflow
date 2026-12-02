@@ -5,6 +5,8 @@ disable-model-invocation: true
 argument-hint: [numéro du ticket, ex. 02]
 ---
 
+**Mode Ponytail désactivé pendant cette session** (y compris sa ligne de fin « ce que j'ai sauté »).
+
 But : un morceau conçu et découpé jusqu'à des tickets que /code fait d'un coup. Profondeur libre : un enfant encore trop gros reste un `morceau`, à repasser dans /archi. Formats : `~/.claude/simplyworkflow/formats.md`.
 
 ## Entrée

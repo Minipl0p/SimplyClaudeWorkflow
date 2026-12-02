@@ -5,6 +5,8 @@ disable-model-invocation: true
 argument-hint: [texte ou nom de la ligne]
 ---
 
+**Mode Ponytail désactivé pendant cette session** (y compris sa ligne de fin « ce que j'ai sauté »).
+
 But : transformer une ligne de TODO en chantier, vu **de haut**. On ne descend jamais dans le détail d'un morceau : c'est le travail de /archi. Formats : `~/.claude/simplyworkflow/formats.md`.
 
 ## Entrée
