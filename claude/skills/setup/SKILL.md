@@ -38,6 +38,7 @@ Montre le CLAUDE.md et les règles deny que tu vas écrire. Attends l'accord.
   - outil en lecture seule ou sans publication → `deny` sur ses commandes d'écriture ou de publication (git : `push` ; p4 : `submit`, `edit`, `add`, `delete`…), sous les deux formes Bash et PowerShell
   - Chemins Windows : forme `//C:/chemin/**`.
 - **`.work/todo.txt`** (sections `À FAIRE` et `BUGS`) et **`.work/tickets/`**, s'ils n'existent pas.
+- **Dossier de doc** (réponse 5) s'il n'existe pas et que Claude a le droit d'y écrire : toute doc des sessions de ce dossier y va.
 - `.work/` non versionné → ajoute `.work/` au `.gitignore`.
 
 Fini quand : chaque réponse est traduite dans le CLAUDE.md, et chaque droit restreint a sa règle deny.
